@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.desktop.controller.MainController">
+
+    <!-- TOP: Toolbar -->
+    <top>
+        <HBox styleClass="toolbar" spacing="10" alignment="CENTER_LEFT">
+            <padding><Insets top="10" right="15" bottom="10" left="15"/></padding>
+            <Label text="📋 Task Manager" styleClass="app-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <ComboBox fx:id="filterComboBox" promptText="Filter by Status"/>
+            <Button text="+ New Task" onAction="#handleNewTask" styleClass="btn-primary"/>
+        </HBox>
+    </top>
+
+    <!-- CENTER: Task Table -->
+    <center>
+        <VBox spacing="0">
+            <TableView fx:id="taskTable" VBox.vgrow="ALWAYS" styleClass="task-table">
+                <columns>
+                    <TableColumn fx:id="titleColumn" text="Title" prefWidth="250"/>
+                    <TableColumn fx:id="statusColumn" text="Status" prefWidth="130"/>
+                    <TableColumn fx:id="priorityColumn" text="Priority" prefWidth="100"/>
+                    <TableColumn fx:id="dueDateColumn" text="Due Date" prefWidth="150"/>
+                    <TableColumn fx:id="actionsColumn" text="Actions" prefWidth="140"/>
+                </columns>
+                <placeholder>
+                    <Label text="No tasks yet. Click '+ New Task' to get started!" styleClass="empty-label"/>
+                </placeholder>
+            </TableView>
+        </VBox>
+    </center>
+
+    <!-- BOTTOM: Status bar -->
+    <bottom>
+        <HBox styleClass="status-bar" spacing="20" alignment="CENTER_LEFT">
+            <padding><Insets top="6" right="15" bottom="6" left="15"/></padding>
+            <Label fx:id="totalLabel" text="Total: 0"/>
+            <Label fx:id="todoLabel" text="To Do: 0"/>
+            <Label fx:id="inProgressLabel" text="In Progress: 0"/>
+            <Label fx:id="doneLabel" text="Done: 0"/>
+        </HBox>
+    </bottom>
+</BorderPane>

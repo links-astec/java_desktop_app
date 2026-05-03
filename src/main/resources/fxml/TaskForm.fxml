@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.desktop.controller.TaskFormController"
+      spacing="15" styleClass="form-container">
+    <padding><Insets top="20" right="25" bottom="20" left="25"/></padding>
+
+    <Label text="Title *" styleClass="form-label"/>
+    <TextField fx:id="titleField" promptText="Enter task title..." styleClass="form-input"/>
+
+    <Label text="Description" styleClass="form-label"/>
+    <TextArea fx:id="descriptionField" promptText="Enter description..." prefRowCount="3" styleClass="form-input"/>
+
+    <HBox spacing="15">
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Status" styleClass="form-label"/>
+            <ComboBox fx:id="statusCombo" maxWidth="Infinity"/>
+        </VBox>
+        <VBox spacing="5" HBox.hgrow="ALWAYS">
+            <Label text="Priority" styleClass="form-label"/>
+            <ComboBox fx:id="priorityCombo" maxWidth="Infinity"/>
+        </VBox>
+    </HBox>
+
+    <Label text="Due Date" styleClass="form-label"/>
+    <DatePicker fx:id="dueDatePicker" maxWidth="Infinity"/>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <padding><Insets top="10"/></padding>
+        <Button text="Cancel" onAction="#handleCancel" styleClass="btn-secondary"/>
+        <Button text="Save Task" onAction="#handleSave" styleClass="btn-primary"/>
+    </HBox>
+</VBox>

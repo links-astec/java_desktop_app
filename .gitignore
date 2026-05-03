@@ -1,0 +1,44 @@
+# Maven / Java
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDEs and editors
+/.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+*.class
+*.DS_Store
+*.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Build output
+*.jar
+*.war
+*.ear
+
+# Lombok generated files
+*.lombok
+
+# Database
+*.db
+
+# JavaFX
+/hs_err_pid*
+
+# Misc
+*.orig
+
+# Ignore local environment files
+.env

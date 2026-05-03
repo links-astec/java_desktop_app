@@ -1,0 +1,134 @@
+/* ===================== ROOT / FONTS ===================== */
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f5f6fa;
+}
+
+/* ===================== TOOLBAR ===================== */
+.toolbar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 10 15 10 15;
+}
+
+.app-title {
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* ===================== BUTTONS ===================== */
+.btn-primary {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #2980b9;
+}
+
+.btn-secondary {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+    -fx-padding: 8 16 8 16;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+.btn-small {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 4;
+    -fx-font-size: 11px;
+    -fx-cursor: hand;
+}
+
+.btn-danger {
+    -fx-background-color: #e74c3c;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* ===================== TABLE ===================== */
+.task-table {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.task-table .column-header {
+    -fx-background-color: #ecf0f1;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-padding: 10 10 10 10;
+}
+
+.task-table .table-row-cell:odd {
+    -fx-background-color: #fafafa;
+}
+
+.task-table .table-row-cell:even {
+    -fx-background-color: white;
+}
+
+.task-table .table-row-cell:selected {
+    -fx-background-color: #d6eaf8;
+}
+
+.empty-label {
+    -fx-text-fill: #95a5a6;
+    -fx-font-size: 14px;
+}
+
+/* ===================== STATUS BAR ===================== */
+.status-bar {
+    -fx-background-color: #ecf0f1;
+    -fx-border-color: #dde0e5;
+    -fx-border-width: 1 0 0 0;
+}
+
+.status-bar .label {
+    -fx-text-fill: #5d6d7e;
+    -fx-font-size: 12px;
+}
+
+/* ===================== FORM ===================== */
+.form-container {
+    -fx-background-color: white;
+}
+
+.form-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 12px;
+}
+
+.form-input {
+    -fx-border-color: #dde0e5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8;
+}
+
+.form-input:focused {
+    -fx-border-color: #3498db;
+}
+
+/* ===================== COMBO BOX ===================== */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #dde0e5;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
